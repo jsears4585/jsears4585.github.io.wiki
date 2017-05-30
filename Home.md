@@ -1,1 +1,3 @@
-Welcome to the jsears4585.github.io wiki!
+![Duck Pizza GIF](http://cdn.jsears.co/duck_pizza.gif)
+![Duck Running GIF](http://cdn.jsears.co/duck_running.gif)
+
